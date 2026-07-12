@@ -30,7 +30,7 @@ set SESSION=""
 #set CONTEST="mst"                # ICWC Medium Speed Test
 
 #set CONTEST="rttyru"             # ARRL RTTY Round-up
-set CONTEST="naqpcw"             # North American QSO Party CW
+#set CONTEST="naqpcw"             # North American QSO Party CW
 #set CONTEST="naqprtty"           # North American QSO Party RTTY
 #set CONTEST="cq160m"             # CQ 160m CW
 #set CONTEST="arrl_dx"            # ARRL Intl DX - both CW & SSB versions
@@ -52,7 +52,7 @@ set CONTEST="naqpcw"             # North American QSO Party CW
 #set CONTEST="fall50"             # SE VHF Soc -  50 MHz Fall Sprint - August - svhfs.org
 #set CONTEST="namss"              # NA Meteor Scatter Sprint - August
 #set CONTEST="iaru"               # IRAU HF Champs
-#set CONTEST="cols13"             # 13 colonies special event - worked in 2021
+set CONTEST="cols13"             # 13 colonies special event - worked in 2021
 #set CONTEST="sats"               # Satellites worked  - worked in 2021
 #set CONTEST="ftru"               # FT Round-up - December
 #set CONTEST="ten"                 # ARRL 10-meter 
@@ -80,6 +80,7 @@ set LOG_FILE=""
 set LOG_FILE="-i ~/AA2IL/AA2IL.adif"
 #set LOG_FILE="-i ~/AA2IL/AA2IL.adif ~/logs/wsjtx_log.adi"
 #set LOG_FILE="-i ~/AA2IL/AA2IL.adif ~/AA2IL/W6A.adif ~/logs/wsjtx_log.adi"
+#set LOG_FILE="-i ~/AA2IL/N6W.adif"
 if( "X$CONTEST" == "Xnaqpcw" )then
     #set LOG_FILE="-i NAQP.csv"  
     #set LOG_FILE="-i NAQP2.csv"  
