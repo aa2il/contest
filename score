@@ -2,7 +2,7 @@
 ################################################################################
 #
 # score - Rev 1.0
-# Copyright (C) 2021-5 by Joseph B. Attili, joe DOT aa2il AT gmail DOT com
+# Copyright (C) 2021-6 by Joseph B. Attili, joe DOT aa2il AT gmail DOT com
 #
 # Script to run cabrillo converter/scoring code.
 #
@@ -52,7 +52,7 @@ set SESSION=""
 #set CONTEST="fall50"             # SE VHF Soc -  50 MHz Fall Sprint - August - svhfs.org
 #set CONTEST="namss"              # NA Meteor Scatter Sprint - August
 #set CONTEST="iaru"               # IRAU HF Champs
-set CONTEST="cols13"             # 13 colonies special event - worked in 2021
+#set CONTEST="cols13"             # 13 colonies special event - worked in 2021
 #set CONTEST="sats"               # Satellites worked  - worked in 2021
 #set CONTEST="ftru"               # FT Round-up - December
 #set CONTEST="ten"                 # ARRL 10-meter 
@@ -60,10 +60,11 @@ set CONTEST="cols13"             # 13 colonies special event - worked in 2021
 #set CONTEST="mak"                 # Makrothen rtty
 #set CONTEST="ocdx"                 # Oceania DX CW
 
-# Select specific CWT/MST sessions or State QSO party here
+# Select specific CWT/MST/CWOpen sessions or State QSO party here
 #set SESSION="19"                 # Session start time
 #set SESSION="03"                 # Session start time
-#set SESSION="PA"                  # State QSO party
+#set SESSION="PA"                 # State QSO party
+#set SESSION="3"                    # CW Open Session 1, 2 or 3 or blank for ALL
 
 # Most of time, I'm running assited
 set ASSISTED=""
@@ -87,15 +88,15 @@ if( "X$CONTEST" == "Xnaqpcw" )then
     #set LOG_FILE="-i NAQP.adif"
     set LOG_FILE="-i AA2IL.adif"
 else if( "X$CONTEST" == "Xcqp" )then
-    set LOG_FILE="-i W6A4.csv"  
-    #set LOG_FILE="-i W6A.adif"
+    set LOG_FILE="-i N6W2.csv"  
+    #set LOG_FILE="-i N6W.adif"
     #set ASSISTED="-hist ../pyKeyer/CQP/lotwreport.adi"
 else if( "X$CONTEST" == "Xstate" )then
     set LOG_FILE="-i STATE_QPs.csv"                  # One or more state QPs
     #set LOG_FILE="-i STATE_QPs.adif"                 # One or more state QPs
 else if( "X$CONTEST" == "Xcwopen" )then
     set LOG_FILE="-i CWOPEN.csv"
-    set SESSION=1               # CWOpen Session 1, 2 or 3 or blank for ALL
+    #set SESSION=1               # CWOpen Session 1, 2 or 3 or blank for ALL
 endif
 
 echo CONTEST  = $CONTEST
