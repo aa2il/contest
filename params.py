@@ -287,7 +287,7 @@ class PARAMS:
             #fname = 'SS.csv'
             #DIR_NAME = '~/Python/pyKeyer/SS_2024'
             
-            self.history = self.HIST_DIR2+'/SSCW-2024-*.txt'
+            self.history = self.HIST_DIR2+'/SSCW-202*-*.txt'
             #self.history = self.HIST_DIR+'master.csv'
             
         elif args.naqprtty:

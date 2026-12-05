@@ -63,7 +63,7 @@ set SESSION=""
 # Select specific CWT/MST/CWOpen sessions or State QSO party here
 #set SESSION="19"                 # Session start time
 #set SESSION="03"                 # Session start time
-#set SESSION="PA"                 # State QSO party
+#set SESSION="NY"                 # State QSO party
 #set SESSION="3"                    # CW Open Session 1, 2 or 3 or blank for ALL
 
 # Most of time, I'm running assited
@@ -92,7 +92,7 @@ else if( "X$CONTEST" == "Xcqp" )then
     #set LOG_FILE="-i N6W.adif"
     #set ASSISTED="-hist ../pyKeyer/CQP/lotwreport.adi"
 else if( "X$CONTEST" == "Xstate" )then
-    set LOG_FILE="-i STATE_QPs.csv"                  # One or more state QPs
+    #set LOG_FILE="-i STATE_QPs.csv"                  # One or more state QPs
     #set LOG_FILE="-i STATE_QPs.adif"                 # One or more state QPs
 else if( "X$CONTEST" == "Xcwopen" )then
     set LOG_FILE="-i CWOPEN.csv"
